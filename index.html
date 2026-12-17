@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>How to secure your system</title>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+    <div id = "main_screen">
+        <img src="shield-check.svg" class="logo" alt="Security shield">
+    
+    <h2 class = "grretings_text">Mechanism of Secure Your System</h2>
+    <h1 class = "grretings_text">How <span class = "accent">secure </span>does work?</h1>
+    <h3 class = "grretings_text">An interactive</h3>
+    <div class = "buttons">
+    <button id = "startgame_button">Start game</button>
+    <button id  = "howitworks_button"> How It works?</button>
+    </div>
+    <div class = "feauters">
+        
+            <img src="" alt="">
+            <p class = "pluses">~10 mins</p>
+            <img src="" alt="">
+            <p class = "pluses">3 level</p>
+            <img src="" alt="">
+            <p class = "pluses">Begginers Friendly</p>
+        
+    </div>
+    </div>
+    <div id = "game_screen">
+        <div id = "bruteforce">
+            
+    <h1>How Do Passwords Protect Us?</h1>
+    <h2>Understanding Brute Force</h2>
+
+    <p>A brute-force attack attempts to guess a password
+       by trying possible combinations.</p>
+
+    <p>Password length: <span id="password_length">4</span></p>
+    <p>Possible combinations: <span id="combinations">10000</span></p>
+
+    <input type="range" id="length_slider" min="2" max="12" value="4">
+    <div class="bar_container">
+        <div id="combination_bar"></div>
+    </div>
+        </div>
+
+    </div>
+<script src="main.js"></script>
+</body>
+</html>

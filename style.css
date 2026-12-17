@@ -1,0 +1,137 @@
+body{
+    background-color: #0B0F14;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    margin: 0;
+    font-family:monospace;
+    
+    background-image:
+    linear-gradient(#ffffff08 1px, transparent 1px),
+    linear-gradient(90deg, #ffffff08 1px, transparent 1px);
+
+    background-size: 40px 40px;
+
+}
+h1 {
+    font-size: 48px;
+    margin: 16px 0;
+    text-align: center;
+}
+
+h2 {
+    font-size: 14px;
+    color: #9CA3AF;
+    font-weight: normal;
+}
+
+h3 {
+    font-size: 16px;
+    font-weight: normal;
+}
+
+.grretings_text{
+    color:white;
+}
+.accent{
+    
+    color: #00FF9C;
+    text-shadow: 0 0 20px #00FF9C50;
+}
+
+.pluses{
+    color:#9CA3AF;
+}
+#startgame_button{
+    background-color: #00FF9C;
+    color: black;
+    border:none;
+    border-radius: 8px;
+    padding:14px 28px;
+    font-weight:bold;
+    transition: 0.2s ease;
+    cursor:pointer;
+}
+#startgame_button:hover {
+    background-color: #00CC7D;
+    box-shadow: 0 0 20px #00FF9C50;
+
+}
+#howitworks_button{
+    border:2px solid #00CC7D;
+    background-color: transparent;
+    color:#00FF9C;
+    border-radius: 8px;
+    padding: 14px 28px;
+    font-weight: bold;
+    cursor:pointer;
+
+}
+.buttons{
+    display: flex;
+    gap: 16px;
+    margin-top: 30px;
+}
+.feauters{
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    margin-top: 40px;
+}
+.logo{
+    animation: appear 1s ease;
+}
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(-15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+#game_screen {
+    color: white;
+}
+#bruteforce {
+    background-color: #0D1117;
+    border: 1px solid #30363D;
+    border-radius: 16px;
+    padding: 32px;
+    max-width: 600px;
+    text-align: center;
+}
+#length_slider {
+    width: 100%;
+    accent-color: #00FF9C;
+    cursor: pointer;
+}
+#combinations{
+    color:#00FF9C;
+    font-size: 36px;
+    font-weight: bold;
+    display: block;
+}
+.bar_container {
+    width: 100%;
+    height: 12px;
+    background-color: #30363D;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+#combination_bar {
+    height: 100%;
+    width: 33.33%;
+    background-color: #00FF9C;
+    transition: width 0.2s ease;
+}   
+#game_screen {
+    display: none;
+    color: white;
+    flex-direction: column;
+    align-items: center;
+}
