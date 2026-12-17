@@ -1,53 +1,145 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>How to secure your system</title>
+    <title>How Does Security Work?</title>
     <link rel="stylesheet" href="style.css">
-    
 </head>
+
 <body>
-    <div id = "main_screen">
+    <div id="main_screen">
         <img src="shield-check.svg" class="logo" alt="Security shield">
-    
-    <h2 class = "grretings_text">Mechanism of Secure Your System</h2>
-    <h1 class = "grretings_text">How <span class = "accent">secure </span>does work?</h1>
-    <h3 class = "grretings_text">An interactive</h3>
-    <div class = "buttons">
-    <button id = "startgame_button">Start game</button>
-    <button id  = "howitworks_button"> How It works?</button>
-    </div>
-    <div class = "feauters">
-        
-            <img src="" alt="">
-            <p class = "pluses">~10 mins</p>
-            <img src="" alt="">
-            <p class = "pluses">3 level</p>
-            <img src="" alt="">
-            <p class = "pluses">Begginers Friendly</p>
-        
-    </div>
-    </div>
-    <div id = "game_screen">
-        <div id = "bruteforce">
-            
-    <h1>How Do Passwords Protect Us?</h1>
-    <h2>Understanding Brute Force</h2>
 
-    <p>A brute-force attack attempts to guess a password
-       by trying possible combinations.</p>
+        <h2 class="grretings_text">Learn the fundamentals of cybersecurity</h2>
 
-    <p>Password length: <span id="password_length">4</span></p>
-    <p>Possible combinations: <span id="combinations">10000</span></p>
+        <h1 class="grretings_text">
+            How Does <span class="accent">Security</span> Work?
+        </h1>
 
-    <input type="range" id="length_slider" min="2" max="12" value="4">
-    <div class="bar_container">
-        <div id="combination_bar"></div>
+        <h3 class="grretings_text">An interactive cybersecurity simulation</h3>
+
+        <div class="buttons">
+            <button id="startgame_button">Start Game</button>
+            <button id="howitworks_button">How It Works</button>
+        </div>
+
+        <div class="feauters">
+            <p class="pluses">~10 mins</p>
+            <p class="pluses">3 chapters</p>
+            <p class="pluses">Beginner-friendly</p>
+        </div>
     </div>
+
+    <div id="game_screen">
+
+        <h1>How Do Passwords Protect Us?</h1>
+
+        <div class="explanation">
+            <h2>Understanding Brute Force</h2>
+
+            <p>
+                A brute-force attack is a method of attempting to guess
+                a password by systematically trying possible combinations.
+            </p>
+
+            <p>
+                The number of possible combinations grows exponentially
+                as a password becomes longer. This is one reason why
+                password length matters.
+            </p>
+        </div>
+
+        <div id="bruteforce">
+            <h2>Explore It Yourself</h2>
+
+            <p>
+                Move the slider below to discover how the length of
+                an imaginary numeric password affects the number
+                of possible combinations.
+            </p>
+
+            <p>Password length: <span id="password_length">4</span></p>
+
+            <p>
+                Possible combinations:
+                <span id="combinations">10,000</span>
+            </p>
+
+            <input type="range" id="length_slider" min="2" max="12" value="4">
+
+            <div class="bar_container">
+                <div id="combination_bar"></div>
+            </div>
+
+            <p class="pluses">Logarithmic scale</p>
+        </div>
+
+        <div class="explanation">
+            <h2>What Have We Learned?</h2>
+            <p>
+                Longer passwords provide more possible combinations.
+                However, a strong password should also be unpredictable
+                and unique to each account.
+            </p>
+        </div>
+
+        <div id="password_reuse">
+
+            <h1>Why Should Passwords Be Unique?</h1>
+
+            <p class="explanation">
+                Password reuse means using the same password for more
+                than one account. It may seem convenient, but it creates
+                a connection between accounts that should be protected
+                independently.
+            </p>
+
+            <div class="reuse_controls">
+                <button id="reuse_button">Reuse Passwords</button>
+                <button id="unique_button">Use Unique Passwords</button>
+            </div>
+
+            <div class="accounts">
+
+                <div class="account_card" id="email_account">
+                    <img src="mail.svg" class="account_icon" alt="">
+                    <h3>Email</h3>
+                    <p>Password</p>
+                    <span id="passw_email" class="password_value">A</span>
+                    <p class="account_status">Ready</p>
+                </div>
+
+                <div class="account_card" id="gaming_acc">
+                    <img src="gamepad-2.svg" class="account_icon" alt="">
+                    <h3>Gaming</h3>
+                    <p>Password</p>
+                    <span id="gaming_passw" class="password_value">A</span>
+                    <p class="account_status">Ready</p>
+                </div>
+
+                <div class="account_card" id="serv_acc">
+                    <img src="server.svg" class="account_icon" alt="">
+                    <h3>Server</h3>
+                    <p>Password</p>
+                    <span id="serv_passw" class="password_value">A</span>
+                    <p class="account_status">Ready</p>
+                </div>
+                
+            </div>
+
+            <div class="reuse_controls">
+                <button id="exposure_button">Simulate Exposure</button>
+                <button id="reset">Reset</button>
+            </div>
+            <p id = "secure_risk"></p>
+
         </div>
 
     </div>
-<script src="main.js"></script>
+
+    <script src="main.js"></script>
 </body>
+
 </html>
